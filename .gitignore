@@ -1,0 +1,16 @@
+# Data are released on Zenodo, not GitHub.
+data/**
+!data/
+!data/README.md
+!data/STATUS.md
+
+# Regenerated figure files
+outputs/**
+!outputs/
+!outputs/README.md
+
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

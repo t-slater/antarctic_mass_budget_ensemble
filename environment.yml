@@ -1,0 +1,12 @@
+name: amb_ensemble
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - matplotlib
+  - geopandas
+  - shapely
+  - scipy
+  - fonttools
